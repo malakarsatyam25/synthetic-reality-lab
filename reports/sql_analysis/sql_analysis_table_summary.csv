@@ -1,0 +1,13 @@
+table_name,row_count,column_count
+categories,30,2
+customers,50000,3
+employees,1000,3
+order_items,600000,5
+orders,300000,5
+payments,300000,3
+products,10000,4
+promotions,50,2
+returns,30000,3
+shipments,300000,3
+stores,100,2
+suppliers,200,2

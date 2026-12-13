@@ -1,0 +1,5 @@
+table,column,data_type
+order_items,price,int64
+payments,amount,int64
+products,price,int64
+promotions,discount,int64

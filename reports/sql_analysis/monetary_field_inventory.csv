@@ -1,0 +1,5 @@
+table,column
+order_items,price
+payments,amount
+products,price
+promotions,discount

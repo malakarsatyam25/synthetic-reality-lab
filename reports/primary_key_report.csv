@@ -1,0 +1,13 @@
+table,candidate_column,null_values,duplicate_values,status
+categories,category_id,0,0,Pass
+customers,customer_id,0,0,Pass
+employees,employee_id,0,0,Pass
+order_items,order_item_id,0,0,Pass
+orders,order_id,0,0,Pass
+payments,payment_id,0,0,Pass
+products,product_id,0,0,Pass
+promotions,promotion_id,0,0,Pass
+returns,return_id,0,0,Pass
+shipments,shipment_id,0,0,Pass
+stores,store_id,0,0,Pass
+suppliers,supplier_id,0,0,Pass

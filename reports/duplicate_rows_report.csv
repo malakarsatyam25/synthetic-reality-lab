@@ -1,0 +1,13 @@
+table,rows,fully_duplicate_rows
+categories,30,0
+customers,50000,0
+employees,1000,0
+order_items,600000,0
+orders,300000,0
+payments,300000,0
+products,10000,0
+promotions,50,0
+returns,30000,0
+shipments,300000,0
+stores,100,0
+suppliers,200,0

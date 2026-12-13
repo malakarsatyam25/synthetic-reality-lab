@@ -1,0 +1,13 @@
+table_name,rows,columns,missing_cells,duplicate_rows
+categories,30,2,0,0
+customers,50000,3,0,0
+employees,1000,3,0,0
+order_items,600000,5,0,0
+orders,300000,5,0,0
+payments,300000,3,0,0
+products,10000,4,0,0
+promotions,50,2,0,0
+returns,30000,3,0,0
+shipments,300000,3,0,0
+stores,100,2,0,0
+suppliers,200,2,0,0

@@ -1,0 +1,12 @@
+child_table,child_column,parent_table,parent_column,checked_non_null,unmatched_count,status
+orders,customer_id,customers,customer_id,300000,0.0,Pass
+orders,store_id,stores,store_id,300000,0.0,Pass
+orders,promotion_id,promotions,promotion_id,300000,0.0,Pass
+order_items,order_id,orders,order_id,600000,0.0,Pass
+order_items,product_id,products,product_id,600000,0.0,Pass
+products,category_id,categories,category_id,10000,0.0,Pass
+products,supplier_id,suppliers,supplier_id,10000,0.0,Pass
+payments,order_id,orders,order_id,300000,0.0,Pass
+returns,order_id,orders,order_id,0,,Skipped: expected column not found
+shipments,order_id,orders,order_id,300000,0.0,Pass
+employees,store_id,stores,store_id,1000,0.0,Pass

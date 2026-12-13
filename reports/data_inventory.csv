@@ -1,0 +1,13 @@
+table,rows,columns,memory_mb,column_names
+categories.csv,30,2,0.0,"category_id, category_name"
+customers.csv,50000,3,1.91,"customer_id, city, signup_date"
+employees.csv,1000,3,0.02,"employee_id, store_id, salary"
+order_items.csv,600000,5,22.89,"order_item_id, order_id, product_id, qty, price"
+orders.csv,300000,5,14.31,"order_id, customer_id, store_id, order_date, promotion_id"
+payments.csv,300000,3,6.87,"payment_id, order_id, amount"
+products.csv,10000,4,0.31,"product_id, category_id, supplier_id, price"
+promotions.csv,50,2,0.0,"promotion_id, discount"
+returns.csv,30000,3,0.69,"return_id, order_item_id, refund"
+shipments.csv,300000,3,8.77,"shipment_id, order_id, status"
+stores.csv,100,2,0.0,"store_id, city"
+suppliers.csv,200,2,0.0,"supplier_id, country"

@@ -1,0 +1,13 @@
+table,rows_before,rows_after,exact_duplicate_rows_detected,exact_duplicate_rows_removed,columns_before,columns_after
+categories,30,30,0,0,2,2
+customers,50000,50000,0,0,3,3
+employees,1000,1000,0,0,3,3
+order_items,600000,600000,0,0,5,5
+orders,300000,300000,0,0,5,5
+payments,300000,300000,0,0,3,3
+products,10000,10000,0,0,4,4
+promotions,50,50,0,0,2,2
+returns,30000,30000,0,0,3,3
+shipments,300000,300000,0,0,3,3
+stores,100,100,0,0,2,2
+suppliers,200,200,0,0,2,2

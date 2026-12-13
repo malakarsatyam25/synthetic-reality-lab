@@ -1,0 +1,2 @@
+tables_loaded,total_rows_across_tables,tables_with_full_duplicate_rows,total_full_duplicate_rows,columns_with_missing_values,total_missing_cells,primary_key_candidates_needing_review,date_columns_with_unparseable_values,relationships_needing_review
+12,1591380,0,0,0,0,0,0,0

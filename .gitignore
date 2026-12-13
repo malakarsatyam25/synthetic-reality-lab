@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+my_virtual/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+
+# Large datasets
+data/raw/
+data/processed/
+
+# Operating system
+.DS_Store
+Thumbs.db

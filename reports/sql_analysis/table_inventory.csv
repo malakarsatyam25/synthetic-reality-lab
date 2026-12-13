@@ -1,0 +1,13 @@
+table_name,row_count,columns
+categories,30,"category_id, category_name"
+customers,50000,"customer_id, city, signup_date"
+employees,1000,"employee_id, store_id, salary"
+order_items,600000,"order_item_id, order_id, product_id, qty, price"
+orders,300000,"order_id, customer_id, store_id, order_date, promotion_id"
+payments,300000,"payment_id, order_id, amount"
+products,10000,"product_id, category_id, supplier_id, price"
+promotions,50,"promotion_id, discount"
+returns,30000,"return_id, order_item_id, refund"
+shipments,300000,"shipment_id, order_id, status"
+stores,100,"store_id, city"
+suppliers,200,"supplier_id, country"

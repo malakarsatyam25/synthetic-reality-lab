@@ -1,0 +1,9 @@
+metric,value,interpretation
+Order table rows,300000,Rows in the processed orders table; verify order grain.
+Unique order IDs,300000,Distinct order identifiers.
+Customers represented in orders,49886,Distinct customer IDs in order records.
+Stores represented in orders,100,Distinct store IDs in order records.
+Product table rows,10000,Rows in the products table; not a rate.
+Payment table rows,300000,Rows in the payments table; not a rate.
+Return table rows,30000,Rows in the returns table; not a rate.
+Shipment table rows,300000,Rows in the shipments table; not a rate.
